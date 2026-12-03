@@ -32,7 +32,28 @@ Me especializo en el desarrollo de soluciones con Python, la automatización de 
 
 ## 🚀 Proyectos destacados
 
-### 🐍 1. DataFlow ETL Pipeline | Data Engineering
+### 🧪 1. TalentoLab · Automation Testing | QA Automation
+
+Framework de automatización de pruebas en Python con Pytest, Selenium WebDriver (Page Object Model) y Requests, para pruebas de UI sobre SauceDemo y de API sobre JSONPlaceholder.
+
+- 34 casos automatizados (22 de UI + 12 de API), parametrizados con datos externos en CSV y JSON.
+- Validación de respuestas de API en 5 niveles: status, cabeceras, estructura, contenido y tiempo.
+- Reportes HTML con capturas automáticas en cada fallo y logging centralizado.
+- CI con GitHub Actions en cada push y pull request, con smoke tests como gate.
+
+#### 🏗️ Arquitectura del framework
+
+<a href="arquitectura_automation_testing.png">
+  <img src="arquitectura_automation_testing.png"
+       alt="Arquitectura del framework de Automation Testing con Pytest, Selenium y GitHub Actions"
+       width="550">
+</a>
+
+📐 [Ver arquitectura completa](arquitectura_automation_testing.png)
+
+🔗 [Ver repositorio](https://github.com/MercuryAR/proyecto-final-automation-testing-paulo-orsini)
+
+### 🐍 2. DataFlow ETL Pipeline | Data Engineering
 
 Proyecto de procesamiento y transformación de datos con Python, orientado a la automatización de tareas y la organización de información.
 
@@ -50,7 +71,7 @@ Proyecto de procesamiento y transformación de datos con Python, orientado a la 
 
 🔒 Repositorio privado.
 
-### 🔎 2. Web Scraping y Automatización con Python
+### 🔎 3. Web Scraping y Automatización con Python
 
 Proyecto de automatización de procesos mediante Python, orientado a la extracción, procesamiento y organización de información desde plataformas web.
 
@@ -70,7 +91,7 @@ Incluye técnicas de web scraping, tratamiento de datos y generación de resulta
 
 🔒 Repositorio privado.
 
-### 🛒 3. DeporShop | E-commerce Full Stack
+### 🛒 4. DeporShop | E-commerce Full Stack
 Aplicación de comercio electrónico con backend en Java y Spring Boot, frontend en React y TypeScript, y rediseño UX/UI propio desarrollado en Figma.
 
 - Diseño responsive para desktop, tablet y mobile.
@@ -79,7 +100,7 @@ Aplicación de comercio electrónico con backend en Java y Spring Boot, frontend
 
 🔗 [Ver repositorio](https://github.com/MercuryAR/deporshop-ecommerce) · [Demo en vivo](https://deporshop-frontend.onrender.com/)
 
-### 🎨 4. Ollas y Esquinas | Desarrollo Web y UX/UI
+### 🎨 5. Ollas y Esquinas | Desarrollo Web y UX/UI
 Proyecto de desarrollo web con diseño de interfaz y organización visual de componentes.
 
 🔗 [Ver repositorio](https://github.com/MercuryAR/unpilar-efa-ollas-y-esquinas)

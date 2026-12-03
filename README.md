@@ -34,6 +34,8 @@ Me especializo en el desarrollo de soluciones con Python, la automatización de 
 
 ### 🧪 1. TalentoLab · Automation Testing | QA Automation
 
+🎓 Proyecto final del curso **QA Automation** de [Talento Tech](https://talentotech.bue.edu.ar/), programa de la Agencia de Habilidades para el Futuro, con certificación emitida por el Ministerio de Educación de la Ciudad de Buenos Aires.
+
 Framework de automatización de pruebas en Python con Pytest, Selenium WebDriver (Page Object Model) y Requests, para pruebas de UI sobre SauceDemo y de API sobre JSONPlaceholder.
 
 - 34 casos automatizados (22 de UI + 12 de API), parametrizados con datos externos en CSV y JSON.
